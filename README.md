@@ -50,15 +50,16 @@ An exploratory data analysis project investigating gaming habits. Includes data 
 
 A dynamic financial modelling tool built in Google Sheets to compare different property ownership, renting and investment strategies over the long term in Australia using real rates and figures (2024).
 
-The model allows users to adjust financial assumptions and explore how different decisions affect their projected financial position over time.
+The model allows users to adjust xfinancial assumptions and explore how different decisions affect their projected financial position over time.
 
 Scenarios modelled:
 - **Principal Place of Residence (PPR):** Purchasing and living in a property.
-- **Renting + Investment Property (IP):** Purchasing an investment property while renting elsewhere.
-- **Renting + Investing:** Receiving a rate of interest (investing) while continuing to rent.
+- **Renting + Investment Property (IP):** Purchasing an investment property while renting.
+- **Renting + Investing:** Receiving an assumed rate of interest (investing) while renting.
  
 Features:
 - Configurable property, mortgage, rental and investment assumptions.
+- Configurable year-on-year rate, salary and expense figures.
 - Two-person financial modelling with individual income and expenses.
 - Year-by-year cash flow and savings projections.
 - Property equity, investment returns and asset growth calculations.
