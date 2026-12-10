@@ -1,5 +1,5 @@
 
-# My work ...
+# My work
 
 A collection of applications, scripts, analyses and solutions I've built to solve problems, explore ideas and improve workflows.
 
